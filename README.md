@@ -21,7 +21,7 @@
 1. Add the following line to your `Podfile`:
 
     ```ruby
-    pod 'swift-ads-package', '~> 1.1.1'
+    pod 'swift-ads-package', '~> 1.1.2'
     ```
 
 2. Run the following command to install the Swift Ads Package:
