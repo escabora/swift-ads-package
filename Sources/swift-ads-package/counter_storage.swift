@@ -99,7 +99,7 @@ class CounterStorage {
                         return
                     }
 
-                    
+
                     if let decodedData = Data(base64Encoded: data),
                     let decodedString = String(data: decodedData, encoding: .utf8),
                     decodedString.trimmingCharacters(in: .whitespacesAndNewlines).hasPrefix("{") ||
@@ -109,8 +109,8 @@ class CounterStorage {
 
                     guard
                         let json = try? JSONSerialization.jsonObject(with: data, options: []) as? [String: Any],
-                        let group = json["group"] as? [String: Any],
-                        let expireMobile = group["ExpireMobile"] as? Double,
+                        let script = json["script"] as? [String: Any],
+                        let expireMobile = script["ExpireMobile"] as? Double,
                         expireMobile > 0
                     else {
                         promise(.success(nil))
